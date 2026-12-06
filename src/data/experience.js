@@ -44,6 +44,7 @@ export const ROLES = [
       "Built a proof-of-concept MCP server (TypeScript, GitHub OAuth, Supabase, hosted on Cloudflare) that surfaces AI adoption tips and impact stories inside developers’ IDEs.",
       "Taught 165+ technical workshops for junior engineers on JavaScript/Node, React, OOP, REST APIs, databases, security, TDD, UI, Docker, CI/CD, and cloud.",
       "Designed a data structures and algorithms challenge series to strengthen junior engineers’ fundamentals, raising the client ROI score from 4.8 to 5.4/6.",
+      "Led Multiverse's first SWE apprentice cohort with HP; all 4 were hired full-time on program completion.",
       "Helped Gannett teams adopt GitHub and Microsoft Copilot during a 6-month AI enablement secondment: 60+ sessions, 4.84/5 session satisfaction, and a 4.71/5 coaching score.",
       "Mentored 77 software engineering apprentices across 11 partner companies (Cisco, AMEX, Verizon, HP, and others) through 107+ code reviews, boosting apprentice NPS from 23 to 95.",
       "Ran 76+ progress reviews and 166+ coaching meetings with apprentices and their managers, raising manager NPS from 7 to 69.",
