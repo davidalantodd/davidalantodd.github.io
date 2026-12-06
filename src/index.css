@@ -861,7 +861,7 @@ img {
   opacity: 1;
 }
 
-/* the field-guide header every sign opens with: the stop's bird, the topic, and the bird's name */
+/* the field-guide header every sign opens with: the stop's bird and the topic */
 .sign-head {
   display: flex;
   flex-wrap: wrap;
@@ -876,12 +876,6 @@ img {
   height: calc(32px * var(--fit, 1));
   flex: none;
   overflow: visible;
-}
-
-.sign-head em {
-  font-size: calc(0.88rem * var(--fit, 1));
-  color: var(--muted);
-  white-space: nowrap;
 }
 
 .sign-head .kicker {

@@ -34,8 +34,8 @@ function RoleCard({ role, side }) {
     if (toggled.current) window.dispatchEvent(new Event('scenes:relayout'))
   }, [open])
 
-  // The extra bullets stay on the page, just collapsed with hidden="until-found". That way a recruiter's
-  // Ctrl-F still finds them: the browser fires "beforematch" and we open the card to show the match.
+  // Extra bullets stay in the page, collapsed with hidden="until-found", so in-page search still finds them.
+  // The browser fires "beforematch" and we open the card to show the match.
   // (Chrome, Edge and Firefox support this; Safari treats it as plain hidden.)
   const moreRef = useRef(null)
   useEffect(() => {

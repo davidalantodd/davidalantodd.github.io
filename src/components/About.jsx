@@ -28,7 +28,7 @@ const Tags = ({ items }) => (
   </div>
 )
 
-// Every sign opens like a field-guide plate: the bird at that stop, the topic, and the bird's name.
+// Every sign opens like a field-guide plate: the bird at that stop and the topic. The bird's name shows on hover.
 function SignHead({ index, label }) {
   const bird = BIRDS[index]
   return (
@@ -37,7 +37,6 @@ function SignHead({ index, label }) {
         <use href={`#${bird.symbol}`} />
       </svg>
       <span className="kicker">{label}</span>
-      <em>· {bird.name}</em>
     </header>
   )
 }
